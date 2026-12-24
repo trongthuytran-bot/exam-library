@@ -1,0 +1,464 @@
+{
+  "metadata": {
+    "title": "Cơ sở dữ liệu bộ đề kiểm tra học kỳ lớp 4–12 Việt Nam (Năm học 2026–2027)",
+    "updated_date": "2026-12-23",
+    "academic_year": "2026-2027",
+    "curriculum": "GDPT 2018",
+    "unified_textbook": "Kết nối tri thức với cuộc sống (Quyết định 3588/QĐ-BGDĐT)",
+    "target_audience": "Phụ huynh và học sinh tự ôn luyện tại nhà (ưu tiên khu vực TP.HCM)",
+    "intended_use": "Tài liệu ngữ cảnh (grounding knowledge base) cho Google AI Studio",
+    "notes": "Chỉ chứa thông tin đã xác minh đến 23/12/2026. Bảng giá, ưu đãi và đường dẫn có thể thay đổi sau ngày cập nhật."
+  },
+  "policy_updates_2026_2027": {
+    "unified_textbook": {
+      "decision": "Quyết định 3588/QĐ-BGDĐT (theo irukaedu.vn ghi ngày 26/12/2025)",
+      "legal_basis": [
+        "Nghị quyết 71-NQ/TW",
+        "Nghị quyết 281/NQ-CP",
+        "Nghị quyết 248/2025/QH15 (hiệu lực 01/01/2026)"
+      ],
+      "book_series": "Kết nối tri thức với cuộc sống",
+      "legacy_books": "Bản in từ 2025 trở về trước và bộ Chân trời sáng tạo, Cánh Diều không tiếp tục phát hành làm SGK mới nhưng vẫn dùng làm tài liệu tham khảo",
+      "price_adjustment": "Giá SGK 2026–2027 lớp 1–12 giảm bình quân 13,3%",
+      "free_textbook_roadmap": {
+        "national": "Dự kiến miễn phí từ năm học 2029–2030 (lộ trình đến 2030)",
+        "hcm_city": "Kế hoạch 446 qua năm học 2027–2028, tiến tới miễn phí toàn bộ năm học 2028–2029 theo Nghị định 271 ngày 03/07/2026"
+      },
+      "math_vol1_scope_kntt": {
+        "lop_8": "Đa thức, hằng đẳng thức, tứ giác, định lí Thalès, dữ liệu và biểu đồ",
+        "lop_9": "Phương trình và hệ hai phương trình bậc nhất hai ẩn, bất phương trình, căn thức, hệ thức lượng, đường tròn",
+        "lop_10": "Mệnh đề, tập hợp, bất phương trình hai ẩn, hệ thức lượng, vectơ, số đặc trưng mẫu số liệu (kèm số gần đúng, sai số trong các bộ đề HK1 2026)",
+        "lop_11": "Lượng giác, dãy số – cấp số, mẫu số liệu ghép nhóm, quan hệ song song, giới hạn"
+      }
+    },
+    "circular_89_2026": {
+      "code": "89/2026/TT-BGDĐT",
+      "issued_date": "2026-10-16",
+      "effective_date": "2026-12-01",
+      "disambiguation": "Tránh nhầm với Thông tư 89/2026/TT-BTC của Bộ Tài chính về thuế",
+      "amends": [
+        "Thông tư 27/2020/TT-BGDĐT (đánh giá học sinh tiểu học)",
+        "Thông tư 22/2021/TT-BGDĐT (đánh giá học sinh THCS, THPT)"
+      ],
+      "unchanged": "Không thay thế hẳn hai thông tư cũ; không sửa Điều 9 Thông tư 22 (bài cuối kỳ lớp 9, 12 vẫn hệ số 3)",
+      "common_final_exams": {
+        "grades": [5, 9, 12],
+        "owner": "Sở GDĐT ra đề, thẩm định, cung cấp; nhà trường tổ chức coi thi, chấm bài",
+        "school_owned_grades": [4, 6, 7, 8, 10, 11],
+        "recommended_subjects_cv_8677": {
+          "date": "2026-12-02",
+          "source": "Công văn 8677/BGDĐT-GDPT (dẫn qua soande.vn)",
+          "lop_5": ["Toán", "Tiếng Việt"],
+          "lop_9_12": ["Toán", "Ngữ văn", "Ngoại ngữ 1"]
+        }
+      },
+      "hk1_2026_2027_rollout": {
+        "hanoi": "Thi chung lớp 5, 9, 12 ngày 18/12/2026; CV 6950 cho lớp 5 tỉ lệ 50-30-20",
+        "hcm": "Thi chung 21/12/2026 (Tiếng Việt 5, Ngữ văn 9 và 12) và 22/12/2026 (Toán 5, 9 và 12) cho hơn 500.000 HS; cắt phách/hồi phách chấm ẩn danh; không xếp hạng trường",
+        "next_steps": "Từ HK2 2026–2027 xây dựng ngân hàng câu hỏi chuẩn hóa; từ 2027–2028 từng bước lấy đề chung từ ngân hàng câu hỏi"
+      },
+      "computer_based_testing": "Cho phép khi đủ cơ sở vật chất, hạ tầng và thông báo trước; không bắt buộc; dự thảo nêu dự phòng chuyển sang bài giấy trong 7 ngày làm việc nếu sự cố kỹ thuật",
+      "digital_transcript": "Đẩy mạnh Học bạ số; học bạ giấy vẫn tiếp tục sử dụng trong thời gian chuyển tiếp"
+    }
+  },
+  "exam_structures_by_level": [
+    {
+      "level": "Tiểu học — Lớp 4",
+      "regulations": ["TT 27/2020/TT-BGDĐT", "TT 89/2026/TT-BGDĐT"],
+      "exam_author": "Tổ chuyên môn nhà trường",
+      "duration_format": "Trắc nghiệm, tự luận hoặc kết hợp; khoảng 30–40 phút",
+      "cognitive_levels": "3 mức (Mức 1, Mức 2, Mức 3) thay cho 4 mức của TT 22/2016; tỷ lệ tùy mẫu hoặc địa phương (ví dụ 25-55-20 hoặc 50-30-20)",
+      "scoring_note": "Thang điểm 10, không điểm thập phân. TT 27/2020 đã BỎ quy định 'không cho điểm 0' (xác nhận bởi vksndtc.gov.vn và thkhuongmai.hanoi.edu.vn)."
+    },
+    {
+      "level": "Tiểu học — Lớp 5",
+      "regulations": ["TT 27/2020/TT-BGDĐT", "TT 89/2026/TT-BGDĐT"],
+      "exam_author": "Sở GDĐT (đề chung cuối HK1 và cuối năm một số môn); nhà trường coi và chấm",
+      "duration_format": "Tiếng Việt 5 TP.HCM gồm Đọc (2 điểm đọc thành tiếng, nói nghe tại trường + 8 điểm đọc hiểu, kiến thức TV) và Viết (10 điểm)",
+      "cognitive_levels": "Hà Nội (CV 6950): Mức 1 (50%) - Mức 2 (30%) - Mức 3 (20%)",
+      "transfer_note": "Không tổ chức khảo sát lại HS đã hoàn thành tiểu học khi chuyển cấp; riêng trường đặc thù như THCS-THPT Trần Đại Nghĩa (TP.HCM) có khảo sát 90 phút (20 câu TN tiếng Anh 30 phút + 60 phút tự luận; cần tải đề gốc của Sở để đối chiếu do các bản tin mô tả chưa đồng nhất)."
+    },
+    {
+      "level": "THCS — Lớp 6, 7, 8",
+      "regulations": ["TT 22/2021/TT-BGDĐT", "TT 89/2026/TT-BGDĐT", "Tham khảo CV 7991/BGDĐT-GDTrH"],
+      "exam_author": "Nhà trường",
+      "duration_format": "Kết hợp trắc nghiệm và tự luận (ví dụ Quảng Ngãi CV 4840: TN tối đa 40%); LS&ĐL đánh giá theo từng phân môn",
+      "cognitive_levels": "Ví dụ Quảng Ngãi: 70% Nhận biết và Thông hiểu, 30% Vận dụng",
+      "scoring_note": "Thang điểm 10, làm tròn 1 chữ số thập phân. Chỉ khoảng 12–21% đề Toán THCS theo đủ 4 phần CV 7991 (thống kê irukaedu.vn)."
+    },
+    {
+      "level": "THCS — Lớp 9",
+      "regulations": ["TT 22/2021/TT-BGDĐT", "TT 89/2026/TT-BGDĐT", "Tham khảo CV 7991"],
+      "exam_author": "Sở GDĐT (đề chung cuối HK1 và HK2 một số môn); nhà trường coi và chấm",
+      "duration_format": "Toán 9 chung TP.HCM (12/2026): 6 câu (căn bậc hai, PT/BPT, tỉ số lượng giác, diện tích/chu vi, giải toán lập PT/HPT, đường tròn). Ngữ văn 9 Quảng Ngãi tự luận 100%.",
+      "scoring_note": "Bài kiểm tra cuối kỳ vẫn tính hệ số 3"
+    },
+    {
+      "level": "THPT — Lớp 10, 11",
+      "regulations": ["TT 22/2021/TT-BGDĐT", "TT 89/2026/TT-BGDĐT", "Phụ lục CV 7991/BGDĐT-GDTrH"],
+      "exam_author": "Nhà trường",
+      "duration_format": "Khuôn 4 phần: 3 điểm A-D + 2 điểm Đúng/Sai + 2 điểm trả lời ngắn + 3 điểm tự luận (nếu không dùng trả lời ngắn thì chuyển 2 điểm sang Đúng/Sai thành 4 điểm)",
+      "scoring_note": "CV 7991 không ghi mốc 0,1 - 0,25 - 0,5 - 1; mốc này thuộc QĐ 764 TN THPT nhưng nhiều trường dùng chung"
+    },
+    {
+      "level": "THPT — Lớp 12",
+      "regulations": ["TT 22/2021/TT-BGDĐT", "TT 89/2026/TT-BGDĐT", "CV 7991", "QĐ 764/QĐ-BGDĐT"],
+      "exam_author": "Sở GDĐT (đề chung cuối HK1 và HK2 một số môn)",
+      "duration_format": "Kiểm tra định kỳ khuôn 4 phần hoặc chuẩn QĐ 764. Toán 12 chung TP.HCM có 4 mã đề 4 chữ số, SBD 8 chữ số, tô phiếu TN chuẩn Bộ GDĐT.",
+      "scoring_note": "Bài kiểm tra cuối kỳ tính hệ số 3"
+    }
+  ],
+  "grade_10_entrance_reference": {
+    "policy_timeline": "Năm học 2027–2028 giữ 3 môn đại trà (Toán, Văn, môn thứ 3 địa phương chọn) và 3 môn chuyên; từ năm học 2028–2029 dự kiến đại trà 2 môn (Toán, Văn), chuyên dự thảo phần đọc hiểu 45–50%",
+    "hcm_tb_3584_2026": {
+      "toan": "7 bài tự luận (10 điểm): y = ax^2, PT bậc hai/Viète, xác suất-thống kê, toán thực tế hình học và PT/HPT, hình học phẳng (3 điểm)",
+      "ngu_van": "2 phần (5 điểm + 5 điểm): đọc hiểu văn học + viết đoạn; đọc hiểu nghị luận/thông tin + viết bài nghị luận xã hội",
+      "tieng_anh": "40 câu: Ngữ âm (1-4), Từ vựng-Ngữ pháp-Giao tiếp (5-16), Đọc hiểu (17-28), Viết (29-40). Lưu ý: tóm tắt thứ cấp trên TVPL cộng điểm thành 11,0 (1+3+4+3) nên phải kiểm tra biểu điểm gốc Sở GDĐT TP.HCM"
+    },
+    "hanoi_2024_2026": "Toán tự luận 120 phút, Văn tự luận 120 phút, Ngoại ngữ trắc nghiệm 60 phút (kỳ thi 2026 giữ 3 môn chung + 14 môn chuyên)",
+    "cnn_vnu_2026_via_tak12": "Toán 90 phút (20 TN 5 điểm + 2 TL 5 điểm); Văn 120 phút (20 TN 4 điểm + 2 TL 6 điểm); Chuyên 90 phút (60 TN 7 điểm + 1 TL 3 điểm) — cần đối chiếu gốc flss.vnu.edu.vn"
+  },
+  "tn_thpt_qd_764_scoring": {
+    "subjects": [
+      {
+        "subject": "Ngữ văn",
+        "minutes": 120,
+        "type": "Tự luận",
+        "part_1": null,
+        "part_2": null,
+        "part_3": null,
+        "essay": "Đọc hiểu 4,0 điểm + Viết 6,0 điểm"
+      },
+      {
+        "subject": "Toán",
+        "minutes": 90,
+        "type": "Trắc nghiệm",
+        "part_1": "12 câu x 0,25 = 3,0 điểm",
+        "part_2": "4 câu Đúng/Sai = 4,0 điểm",
+        "part_3": "6 câu x 0,5 = 3,0 điểm"
+      },
+      {
+        "subject": "Vật lí, Hóa học, Sinh học, Địa lí",
+        "minutes": 50,
+        "type": "Trắc nghiệm",
+        "part_1": "18 câu x 0,25 = 4,5 điểm",
+        "part_2": "4 câu Đúng/Sai = 4,0 điểm",
+        "part_3": "6 câu x 0,25 = 1,5 điểm"
+      },
+      {
+        "subject": "Lịch sử, GDKT&PL, Công nghệ (Công nghiệp)",
+        "minutes": 50,
+        "type": "Trắc nghiệm",
+        "part_1": "24 câu x 0,25 = 6,0 điểm",
+        "part_2": "4 câu Đúng/Sai = 4,0 điểm",
+        "part_3": null
+      },
+      {
+        "subject": "Tin học",
+        "minutes": 50,
+        "type": "Trắc nghiệm",
+        "part_1": "24 câu x 0,25 = 6,0 điểm",
+        "part_2": "4 câu tính điểm (2 chung + 2 định hướng tự chọn) = 4,0 điểm (đề in 6 câu)",
+        "part_3": null
+      },
+      {
+        "subject": "Tiếng Anh / Ngoại ngữ",
+        "minutes": 50,
+        "type": "Trắc nghiệm",
+        "part_1": "40 câu A-D = 10,0 điểm (theo phiếu chấm snap-ai.app)",
+        "part_2": null,
+        "part_3": "Lưu ý: một tóm tắt thứ cấp liệt kê Ngoại ngữ ở điều khoản 0,25 điểm nên cần đối chiếu đề minh họa gốc"
+      }
+    ],
+    "true_false_step_scale": {
+      "1_correct": 0.1,
+      "2_correct": 0.25,
+      "3_correct": 0.5,
+      "4_correct": 1.0
+    },
+    "worked_example_math": {
+      "input": "P1: 9/12 đúng; P2: C1=4 ý, C2=3 ý, C3=2 ý, C4=1 ý; P3: 3/6 đúng",
+      "p1_score": 2.25,
+      "p2_score": 1.85,
+      "p3_score": 1.5,
+      "total": 5.6,
+      "common_errors": [
+        "Chia đều 0,25 điểm cho mỗi ý đúng ở Phần II",
+        "Gộp tổng số ý đúng của nhiều câu rồi mới quy đổi",
+        "Áp nhầm 0,5 điểm/câu của Toán sang Vật lí/Hóa học/Sinh học/Địa lí (chỉ 0,25 điểm/câu)"
+      ]
+    }
+  },
+  "merged_provinces_portals_2025": {
+    "effective_date": "2025-06-12",
+    "total_units": "34 (6 thành phố trực thuộc TW + 28 tỉnh)",
+    "key_portals": [
+      {
+        "province": "TP. Hồ Chí Minh",
+        "merged_from": "TP.HCM + Bình Dương + Bà Rịa - Vũng Tàu",
+        "urls": ["https://www.hcm.edu.vn/", "https://lms.hcm.edu.vn/"]
+      },
+      {
+        "province": "TP. Hà Nội",
+        "merged_from": "Giữ nguyên",
+        "urls": ["https://hanoi.edu.vn/", "https://pt.gdhn.vn/"]
+      },
+      {
+        "province": "TP. Hải Phòng",
+        "merged_from": "Hải Phòng + Hải Dương",
+        "urls": ["https://haiphong.edu.vn/"]
+      },
+      {
+        "province": "TP. Đà Nẵng",
+        "merged_from": "Đà Nẵng + Quảng Nam",
+        "urls": ["https://danang.edu.vn/"]
+      },
+      {
+        "province": "Tỉnh Ninh Bình",
+        "merged_from": "Ninh Bình + Hà Nam + Nam Định",
+        "urls": ["https://ninhbinh.edu.vn/"]
+      },
+      {
+        "province": "Tỉnh Nghệ An",
+        "merged_from": "Giữ nguyên",
+        "urls": ["https://giaoducso.nghean.gov.vn/"]
+      },
+      {
+        "province": "Tỉnh Bắc Ninh",
+        "merged_from": "Bắc Ninh + Bắc Giang (TTHC tại Bắc Giang cũ)",
+        "urls": ["http://bacninh.edu.vn/"]
+      },
+      {
+        "province": "Tỉnh Quảng Ngãi",
+        "merged_from": "Quảng Ngãi + Kon Tum",
+        "urls": ["https://tumorong.quangngai.gov.vn/van-ban/huong-dan-kiem-tra-danh-gia-dinh-ki-nam-hoc-2026-2027.html"]
+      }
+    ]
+  },
+  "resource_directory": [
+    {
+      "id": "R01",
+      "tier": "Tầng 1 - Quốc gia / NXBGDVN",
+      "name": "Hoclieu.vn (NXBGDVN)",
+      "urls": ["https://hoclieu.vn/", "https://gs.hoclieu.vn/", "https://hoclieu.vn/sach/global-success"],
+      "grades": "4-12",
+      "strengths": "Tiếng Anh Global Success 1-12; Matific 1-9; ôn thi vào 10 & TN THPT; 170.000+ câu hỏi, 1.600+ đề kiểm tra, 400+ dạng bài tương tác",
+      "pricing_2026": "Có trải nghiệm & gói trả phí; xem bảng giá trực tiếp trên web",
+      "trust_level": "Rất cao"
+    },
+    {
+      "id": "R02",
+      "tier": "Tầng 1 - Quốc gia / NXBGDVN",
+      "name": "Hành trang số & Tập huấn NXBGDVN",
+      "urls": ["https://hanhtrangso.nxbgd.vn/", "https://taphuan.nxbgd.vn/"],
+      "grades": "4-12",
+      "strengths": "SGK điện tử gốc đối chiếu phạm vi tập 1/tập 2",
+      "pricing_2026": "0 VNĐ (taphuan.nxbgd.vn miễn phí cho dạy và học, không kinh doanh)",
+      "trust_level": "Rất cao"
+    },
+    {
+      "id": "R03",
+      "tier": "Tầng 1 - Quốc gia / Văn bản pháp lý",
+      "name": "Cổng Chính phủ & Bồi dưỡng Hà Nội",
+      "urls": ["https://vanban.chinhphu.vn/", "https://xaydungchinhsach.chinhphu.vn/", "https://boiduonghanoi.edu.vn/mod/folder/view.php?id=613"],
+      "grades": "4-12",
+      "strengths": "TT 27/2020, TT 89/2026, CT GDPT 2018 gốc, cấu trúc thi vào 10 HN & TN THPT (TT 22 tra thêm tại cổng trường hoặc thuvienphapluat.vn)",
+      "pricing_2026": "0 VNĐ (miễn phí)",
+      "trust_level": "Rất cao"
+    },
+    {
+      "id": "R04",
+      "tier": "Tầng 2 - Sở GDĐT (TP.HCM)",
+      "name": "LMS Sở GDĐT TP.HCM",
+      "urls": ["https://lms.hcm.edu.vn/", "https://landing.hcm.edu.vn/"],
+      "grades": "6-11 (ghi nhận rõ); Tiểu học tùy trường",
+      "strengths": "Học liệu tương tác H5P, SCORM, ClassIn, NoraClass 3D, hỗ trợ phòng thi máy tính",
+      "pricing_2026": "0 VNĐ cho HS thuộc Sở GDĐT TP.HCM (bắt buộc tài khoản CSDL Ngành)",
+      "trust_level": "Rất cao"
+    },
+    {
+      "id": "R05",
+      "tier": "Tầng 3 - EdTech / Ngân hàng đề",
+      "name": "OLM",
+      "urls": ["https://olm.vn/", "https://olm.vn/gioi-thieu/goi-dich-vu"],
+      "grades": "Phổ thông (gói lẻ nêu rõ Toán, TV, Anh tiểu học)",
+      "strengths": "Luyện tập, tự học trực tuyến đa môn; có gói SVIP nhà trường 9.000.000 VNĐ/năm",
+      "pricing_2026": "VIP 1 năm: 1.400.000 VNĐ; VIP 2 năm: 2.500.000 VNĐ (ưu đãi 25/08-09/09/2026 đã hết hạn); gói đại lý 6T/theo môn",
+      "trust_level": "Cao"
+    },
+    {
+      "id": "R06",
+      "tier": "Tầng 3 - EdTech / Ngân hàng đề",
+      "name": "VioEdu",
+      "urls": ["https://vio.edu.vn/package", "https://tintuc.vio.edu.vn/"],
+      "grades": "Tiểu học & THCS (kiểm tra từng khối trên web)",
+      "strengths": "Toán, Tiếng Việt, Toán Tiếng Anh, Tiếng Anh; chấm tự động & báo cáo phụ huynh",
+      "pricing_2026": "Trang gói 6T: 1 môn 500k, 3 môn 1.259k, 5 môn 2.079k. Bài tin hãng: lẻ 570k-899k/6T; combo 12T 2.099k-2.799k",
+      "trust_level": "Cao"
+    },
+    {
+      "id": "R07",
+      "tier": "Tầng 3 - EdTech / Ngân hàng đề",
+      "name": "Vuihoc",
+      "urls": ["https://vuihoc.vn/"],
+      "grades": "1-12 (theo nguồn thứ cấp)",
+      "strengths": "Khóa nền tảng KNTT, ngân hàng câu hỏi Tiểu học, Tiếng Anh A-talk; có học thử",
+      "pricing_2026": "Trang chủ (Tiểu học): ngân hàng câu hỏi 1.500k; TV/Anh A-talk 1.900k; Toán 1-3 nền tảng & Toán 5 nâng cao 2.600k (phân biệt mức từ 100k/tháng lớp FB nguồn thứ cấp)",
+      "trust_level": "Cao"
+    },
+    {
+      "id": "R08",
+      "tier": "Tầng 3 - EdTech / Ngân hàng đề",
+      "name": "Tuyensinh247",
+      "urls": ["https://tuyensinh247.com/", "https://on.tuyensinh247.com/hoc-phi"],
+      "grades": "4-12 ([S1] có lớp 4-5; [S+] đề HK lớp 7-12)",
+      "strengths": "Toán, Văn, Anh, KHTN, LSĐL, Lí, Hóa, Sinh, Sử, Địa; có lời giải chi tiết/video",
+      "pricing_2026": "[S+] niêm yết 499k/môn (sale T6/T8 249k-254k; sale Noel 399k-449k); luyện thi/HSA 799k-2.699k (có gói kết thúc 31/12/2026)",
+      "trust_level": "Cao"
+    },
+    {
+      "id": "R09",
+      "tier": "Tầng 3 - Chuyên biệt",
+      "name": "MATHX",
+      "urls": ["https://mathx.vn/tai-lieu/bo-20-de-thi-hoc-ki-1-mon-toan-lop-5.html"],
+      "grades": "1-5",
+      "strengths": "Toán Tiểu học (bộ 20 đề HK1 lớp 4-5 KNTT), kế hoạch ôn 3 tuần & lỗi sai thường gặp",
+      "pricing_2026": "Có bộ đề trực tuyến kèm khóa học thu phí (xem trực tiếp trên web)",
+      "trust_level": "Khá cao"
+    },
+    {
+      "id": "R10",
+      "tier": "Tầng 3 - Chuyên biệt",
+      "name": "MapStudy",
+      "urls": ["https://mapstudy.edu.vn/tai-lieu/kho-tai-lieu/kho-de-truong---so---vat-li-12"],
+      "grades": "12 (ghi nhận rõ Vật lí 12)",
+      "strengths": "Kho đề trường-Sở, giữa/cuối HK1, đề KSCL môn Vật lí 12",
+      "pricing_2026": "Chưa rõ biểu phí công khai 2026",
+      "trust_level": "Khá cao"
+    },
+    {
+      "id": "R11",
+      "tier": "Tầng 3 - EdTech lâu năm",
+      "name": "HOCMAI",
+      "urls": ["https://hocmai.vn"],
+      "grades": "Ghi nhận rõ lớp 12",
+      "strengths": "Khóa tổng quát & gia sư luyện thi theo buổi",
+      "pricing_2026": "Nguồn thứ cấp tham khảo 2025-2026: gói toàn diện từ 650k/năm; gia sư 1,6-24 triệu VNĐ (kiểm tra lại giá 2026-2027 trực tiếp)",
+      "trust_level": "Uy tín lâu năm"
+    },
+    {
+      "id": "R12",
+      "tier": "Tầng 3 - EdTech khác",
+      "name": "Moon.vn",
+      "urls": ["https://moon.vn/learning"],
+      "grades": "THPT / ôn thi (tự kiểm tra)",
+      "strengths": "Luyện đề trực tuyến & tra cứu sách ID",
+      "pricing_2026": "Chưa rõ biểu phí 2026",
+      "trust_level": "Cần tự kiểm tra"
+    },
+    {
+      "id": "R13",
+      "tier": "Tầng 4 - Kho PDF cộng đồng",
+      "name": "ToanMath",
+      "urls": ["https://toanmath.com/"],
+      "grades": "THPT (tự kiểm tra nếu tìm THCS)",
+      "strengths": "Chuyên đề, đề HK1, đề thi thử Toán GDPT 2018 định dạng PDF (lọc bỏ tài liệu cũ 2017-2018)",
+      "pricing_2026": "0 VNĐ (miễn phí tải PDF)",
+      "trust_level": "Cao (với tài liệu mới)"
+    },
+    {
+      "id": "R14",
+      "tier": "Tầng 4 - Kho tài liệu cộng đồng",
+      "name": "VnDoc",
+      "urls": ["https://vndoc.com/", "https://vndoc.com/pro"],
+      "grades": "4-12",
+      "strengths": "Bài tập cuối tuần, đề thi, trắc nghiệm đa môn (cần soát chuẩn ma trận KNTT)",
+      "pricing_2026": "Miễn phí / Pro: 89k (1T), 289k (4T), 499k (9T), 629k (12T); Pro Plus: 369k/tháng (1 khối, trừ giáo án)",
+      "trust_level": "Trung bình - Khá"
+    },
+    {
+      "id": "R15",
+      "tier": "Tầng 4 - Kho tài liệu cộng đồng",
+      "name": "VietJack & LoiGiaiHay",
+      "urls": ["https://www.vietjack.com/", "https://loigiaihay.com/tai-lieu"],
+      "grades": "4-12",
+      "strengths": "Đề HK1 KNTT, Global Success, PDF & lời giải SGK (chỉ dùng đối chiếu đáp án)",
+      "pricing_2026": "Miễn phí / VietjackPro VIP (chưa rõ bảng giá 2026)",
+      "trust_level": "Trung bình"
+    }
+  ],
+  "domain_warnings": [
+    {
+      "domain": "igiaoduc.vn",
+      "warning": "Từng ra mắt trong Đề án Hệ tri thức Việt số hóa (Báo Chính phủ đưa tin) và kênh YouTube @igiaoduc giới thiệu là kho học liệu Bộ GDĐT. Tuy nhiên web đang hoạt động ghi địa chỉ Lô B1.4-NT01 KĐT Thanh Hà (Thanh Oai, Hà Nội), email igiaoduc@gmail.com / khotientieuhoc@gmail.com, hotline/Zalo 0986263918 và điều hướng tải sang khotientieuhoc.com (trong khi Điều khoản lưu support@igiaoduc.vn, 02438695712). Thông tin chính thức Bộ GDĐT: 35 Đại Cồ Việt, Bạch Mai, Hà Nội; 024.38695144; bogddt@moet.gov.vn. Không mặc định tài liệu trên igiaoduc.vn là do Bộ thẩm định."
+    },
+    {
+      "domain": "onluyen.hagapa.com/vip",
+      "warning": "Trang riêng thu phí một lần qua VietQR/SePay mở đề Tiếng Việt tiểu học; tránh nhầm với ứng dụng onluyen.vn."
+    },
+    {
+      "domain": "thuvienhoclieu.com / .io.vn / lms.thuvienhoclieu.vn",
+      "warning": "Cần phân biệt tên miền chính, dịch vụ biên soạn bản Word (.io.vn) và hệ thống LMS."
+    }
+  ],
+  "child_data_privacy_law_91_2025": {
+    "law": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15, thông qua 26/06/2025)",
+    "key_articles": {
+      "dieu_24": "Trẻ em là đối tượng cần bảo vệ đặc biệt; công bố hoặc tiết lộ đời sống riêng tư, bí mật cá nhân của trẻ từ đủ 07 tuổi trở lên phải có sự đồng ý của cả trẻ em và người đại diện theo pháp luật",
+      "dieu_9": "Sự đồng ý phải tự nguyện, rõ từng mục đích, không ép gộp điều kiện; im lặng không phải là đồng ý",
+      "dieu_4": "Quyền được biết, xem, chỉnh sửa, rút lại sự đồng ý, yêu cầu xóa dữ liệu cá nhân",
+      "dieu_8": "Hành vi mua bán dữ liệu cá nhân phạt tối đa 10 lần khoản thu; vi phạm khác tới 3 tỷ đồng (tổ chức), cá nhân bằng một nửa"
+    },
+    "risk_stat": "Năm 2024, hơn 66% người dùng Internet Việt Nam bị sử dụng dữ liệu cá nhân trái phép (Tạp chí Quyền con người dẫn VnEconomy)",
+    "parent_rules": [
+      "Ưu tiên tài khoản do trường/Sở cấp và nền tảng rõ pháp nhân",
+      "Dùng email/SĐT phụ của phụ huynh; bỏ chọn chia sẻ quảng cáo/bên thứ ba",
+      "Ẩn họ tên đầy đủ/trường lớp trên bảng xếp hạng công khai; tránh đăng ảnh bài kiểm tra còn thông tin định danh của con",
+      "Yêu cầu xóa tài khoản và dữ liệu khi ngừng sử dụng"
+    ]
+  },
+  "parent_checklists": {
+    "six_quality_criteria": [
+      "Biên soạn theo Chương trình GDPT 2018 (ưu tiên năm học 2025-2026 và 2026-2027)",
+      "Phạm vi kiến thức khớp tập 1 hoặc tập 2 bộ Kết nối tri thức với cuộc sống (hoặc đúng sách trường đang dạy)",
+      "Đúng định dạng từng cấp học (3 mức ở Tiểu học; TN/TL hợp lý ở THCS; khuôn 4 phần hoặc chuẩn QĐ 764 ở THPT)",
+      "Có đáp án kèm hướng dẫn chấm từng bước, từng ý",
+      "Nguồn tải rõ ràng, không dính quảng cáo che mất hình vẽ hoặc công thức",
+      "Có thông tin thời gian làm bài sát thực tế"
+    ],
+    "six_teacher_questions_grades_5_9_12": [
+      "Học kỳ này, môn nào của lớp con làm bằng đề chung của Sở GDĐT?",
+      "Ngày kiểm tra từng môn là ngày nào?",
+      "Thời gian làm bài mỗi môn bao nhiêu phút?",
+      "Đề theo khuôn nào (tự luận 100%, trắc nghiệm cộng tự luận, hay đủ 4 phần theo CV 7991)?",
+      "Trường hoặc Sở có công bố đề cương hoặc phạm vi ôn tập chung không?",
+      "Con làm bài trên giấy hay trên máy tính?"
+    ],
+    "exam_strategy_tips": {
+      "phan_1": "0,25 điểm/câu: làm nhanh, đánh dấu câu phân vân quay lại sau",
+      "phan_2": "Đúng/Sai: đọc kỹ từng khẳng định, tính một lần cho dữ kiện chung vì sai 1 ý mất 0,5 điểm",
+      "phan_3": "Trả lời ngắn: rà đơn vị đo, dấu âm/dương và yêu cầu làm tròn vì chỉ chấm kết quả cuối",
+      "phan_4": "Tự luận 3 điểm: giữ đủ thời gian trình bày để phân loại khá giỏi"
+    }
+  },
+  "roadmap_3_weeks": [
+    {
+      "week": 1,
+      "goal": "Chẩn đoán & vá lỗ hổng",
+      "actions": "Đối chiếu mục lục tập 1/2 KNTT, làm 1–2 đề cơ bản lập danh sách lỗi",
+      "sources": ["hanhtrangso.nxbgd.vn", "hoclieu.vn"]
+    },
+    {
+      "week": 2,
+      "goal": "Luyện cấu trúc theo dạng",
+      "actions": "In giấy làm 2–3 đề/môn mỗi tuần, ghi sổ tay lỗi đơn vị/làm tròn/tự luận",
+      "sources": ["Đề chung HK1 TP.HCM/Hà Nội", "mathx.vn", "toanmath.com", "Khóa [S+] Tuyensinh247"]
+    },
+    {
+      "week": 3,
+      "goal": "Mô phỏng phòng thi",
+      "actions": "Làm 1–2 đề bấm đúng giờ thật (lớp 12 luyện thêm phiếu tô TN chuẩn Bộ), nghỉ nhẹ tối trước thi",
+      "sources": ["Đề trường/Sở mới nhất", "lms.hcm.edu.vn", "olm.vn", "vio.edu.vn"]
+    }
+  ]
+}
