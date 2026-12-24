@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg-m" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for Android adaptive maskable safe zone -->
+  <rect width="512" height="512" fill="url(#bg-m)" />
+  <g transform="translate(64 64) scale(0.75)">
+    <path d="M108 156 C108 140 120 128 136 128 L236 128 C247 128 256 137 256 148 L256 364 C256 353 247 344 236 344 L136 344 C120 344 108 332 108 316 Z" fill="#ffffff" />
+    <path d="M404 156 C404 140 392 128 376 128 L276 128 C265 128 256 137 256 148 L256 364 C256 353 265 344 276 344 L376 344 C392 344 404 332 404 316 Z" fill="#e0f2fe" />
+    <rect x="252" y="144" width="8" height="220" rx="4" fill="#0369a1" opacity="0.22" />
+    <rect x="136" y="172" width="90" height="16" rx="8" fill="#bae6fd" />
+    <rect x="136" y="210" width="90" height="16" rx="8" fill="#bae6fd" />
+    <rect x="136" y="248" width="66" height="16" rx="8" fill="#7dd3fc" />
+    <rect x="136" y="286" width="80" height="16" rx="8" fill="#bae6fd" />
+    <circle cx="332" cy="236" r="52" fill="#10b981" />
+    <path d="M306 236 L324 254 L360 216" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="176" y="396" width="160" height="22" rx="11" fill="#ffffff" opacity="0.92" />
+  </g>
+</svg>
