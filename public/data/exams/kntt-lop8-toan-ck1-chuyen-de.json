@@ -1,0 +1,202 @@
+{
+  "id": "ext-g8-toan-ck1-katex",
+  "title": "Toán học 8 — Cuối học kỳ 1 (Đề JSON mở rộng · Chuyên đề Hằng đẳng thức & Thales)",
+  "grade": 8,
+  "subject": "Toán học",
+  "term": "cuoi_hk1",
+  "examCode": "Đề JSON #1",
+  "durationMinutes": 45,
+  "scoringStyle": "thcs_decimal",
+  "textbookScope": "SGK Toán 8 Tập 1 Kết nối tri thức: Đa thức, Hằng đẳng thức đáng nhớ, Tứ giác, Định lí Thales và Dữ liệu biểu đồ.",
+  "policyNote": "Đề tự luyện mô phỏng nạp từ kho ./data/manifest.json (không phải đề gốc Sở/Trường). Lớp 8 áp dụng TT 22/2021 làm tròn đến 1 chữ số thập phân.",
+  "description": "Bộ đề 13 câu (3 phần chuẩn THCS, tổng 10 điểm) kèm công thức toán KaTeX hiển thị rõ ràng trên máy tính, điện thoại và máy tính bảng.",
+  "questions": [
+    {
+      "id": "ext8-m1",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Hằng đẳng thức đáng nhớ",
+      "prompt": "Khai triển biểu thức $(2x - 3)^2$ theo hằng đẳng thức đáng nhớ ta được kết quả nào?",
+      "options": [
+        "$4x^2 - 12x + 9$",
+        "$4x^2 - 6x + 9$",
+        "$2x^2 - 12x + 9$",
+        "$4x^2 + 12x + 9$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Áp dụng $(A - B)^2 = A^2 - 2AB + B^2$ với $A = 2x, B = 3$: $(2x)^2 - 2\\cdot 2x\\cdot 3 + 3^2 = 4x^2 - 12x + 9$."
+    },
+    {
+      "id": "ext8-m2",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Phân tích đa thức thành nhân tử",
+      "prompt": "Phân tích đa thức $P(x) = x^3 - 9x$ thành nhân tử, kết quả đúng là:",
+      "options": [
+        "$x(x - 3)(x + 3)$",
+        "$x(x - 9)$",
+        "$(x - 3)^3$",
+        "$x(x - 3)^2$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Đặt nhân tử chung $x$ rồi dùng hiệu hai bình phương: $x^3 - 9x = x(x^2 - 9) = x(x - 3)(x + 3)$."
+    },
+    {
+      "id": "ext8-m3",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Rút gọn biểu thức đại số",
+      "prompt": "Giá trị của biểu thức $$A = (x + 2)^2 - (x - 2)^2 + (x - 1)(x + 1) - x^2$$ tại $x = 5$ là:",
+      "options": [
+        "$39$",
+        "$41$",
+        "$21$",
+        "$19$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Rút gọn: $(x+2)^2 - (x-2)^2 = 8x$ và $(x-1)(x+1) - x^2 = -1$. Do đó $A = 8x - 1$. Thay $x = 5$ được $A = 8\\cdot 5 - 1 = 39$."
+    },
+    {
+      "id": "ext8-m4",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Tứ giác đặc biệt",
+      "prompt": "Hình bình hành $ABCD$ có thêm điều kiện nào sau đây thì trở thành hình chữ nhật?",
+      "options": [
+        "Hai đường chéo bằng nhau ($AC = BD$)",
+        "Hai đường chéo vuông góc ($AC \\perp BD$)",
+        "Hai cạnh kề bằng nhau ($AB = AD$)",
+        "Một đường chéo là phân giác của một góc"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Theo dấu hiệu nhận biết hình chữ nhật (Toán 8 KNTT), hình bình hành có hai đường chéo bằng nhau là hình chữ nhật."
+    },
+    {
+      "id": "ext8-m5",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Định lí Thales",
+      "prompt": "Cho $\\triangle ABC$ có $MN \\parallel BC$ ($M \\in AB, N \\in AC$). Biết $AM = 4\\text{ cm}, MB = 6\\text{ cm}, AN = 6\\text{ cm}$. Độ dài $NC$ bằng:",
+      "options": [
+        "$9\\text{ cm}$",
+        "$8\\text{ cm}$",
+        "$10\\text{ cm}$",
+        "$4\\text{ cm}$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Theo định lí Thales: $\\dfrac{AM}{MB} = \\dfrac{AN}{NC} \\Rightarrow \\dfrac{4}{6} = \\dfrac{6}{NC} \\Rightarrow NC = \\dfrac{36}{4} = 9\\text{ cm}$."
+    },
+    {
+      "id": "ext8-m6",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Đường trung bình tam giác",
+      "prompt": "Cho $\\triangle ABC$ có $M, N$ lần lượt là trung điểm của $AB$ và $AC$. Nếu $BC = 15\\text{ cm}$ thì độ dài $MN$ là:",
+      "options": [
+        "$7,5\\text{ cm}$",
+        "$30\\text{ cm}$",
+        "$5\\text{ cm}$",
+        "$10\\text{ cm}$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Đường trung bình $MN$ của $\\triangle ABC$ song song và bằng nửa cạnh đáy $BC$: $MN = \\dfrac{15}{2} = 7,5\\text{ cm}$."
+    },
+    {
+      "id": "ext8-tf1",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Đa thức & Hằng đẳng thức",
+      "prompt": "Xét đa thức $$Q(x) = (x + 1)^3 - x^3 - 3x^2 - 1$$. Hãy chọn Đúng hoặc Sai cho mỗi khẳng định sau:",
+      "statements": [
+        { "label": "a", "text": "Khai triển $(x + 1)^3 = x^3 + 3x^2 + 3x + 1$.", "correct": true },
+        { "label": "b", "text": "Sau khi rút gọn, $Q(x) = 3x$.", "correct": true },
+        { "label": "c", "text": "Bậc của đa thức $Q(x)$ sau khi thu gọn là $3$.", "correct": false },
+        { "label": "d", "text": "Tại $x = -4$, giá trị của $Q(-4)$ bằng $-12$.", "correct": true }
+      ],
+      "points": 1.0,
+      "explanation": "Ta có $(x+1)^3 = x^3 + 3x^2 + 3x + 1$, suy ra $Q(x) = 3x$ (bậc 1). Khi $x = -4$, $Q(-4) = 3\\cdot(-4) = -12$."
+    },
+    {
+      "id": "ext8-tf2",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Định lí Thales & Phân giác",
+      "prompt": "Cho $\\triangle ABC$ có $AB = 6\\text{ cm}, AC = 9\\text{ cm}, BC = 10\\text{ cm}$, đường phân giác trong $AD$ ($D \\in BC$). Xét các khẳng định:",
+      "statements": [
+        { "label": "a", "text": "Tỉ số $\\dfrac{DB}{DC} = \\dfrac{AB}{AC} = \\dfrac{2}{3}$.", "correct": true },
+        { "label": "b", "text": "Độ dài đoạn thẳng $DB = 4\\text{ cm}$.", "correct": true },
+        { "label": "c", "text": "Độ dài đoạn thẳng $DC = 5\\text{ cm}$.", "correct": false },
+        { "label": "d", "text": "Hiệu $DC - DB = 2\\text{ cm}$.", "correct": true }
+      ],
+      "points": 1.0,
+      "explanation": "Theo tính chất đường phân giác: $\\dfrac{DB}{DC} = \\dfrac{6}{9} = \\dfrac{2}{3}$ và $DB + DC = 10$, nên $DB = 4\\text{ cm}, DC = 6\\text{ cm}$, suy ra $DC - DB = 2\\text{ cm}$."
+    },
+    {
+      "id": "ext8-tf3",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Tứ giác & Hình thoi",
+      "prompt": "Cho hình thoi $ABCD$ có độ dài hai đường chéo $AC = 12\\text{ cm}$ và $BD = 16\\text{ cm}$, giao điểm hai đường chéo là $O$.",
+      "statements": [
+        { "label": "a", "text": "Hai đường chéo $AC$ và $BD$ vuông góc với nhau tại trung điểm $O$.", "correct": true },
+        { "label": "b", "text": "Độ dài cạnh $AB$ của hình thoi bằng $10\\text{ cm}$.", "correct": true },
+        { "label": "c", "text": "Diện tích hình thoi $ABCD$ bằng $192\\text{ cm}^2$.", "correct": false },
+        { "label": "d", "text": "Chu vi hình thoi $ABCD$ bằng $40\\text{ cm}$.", "correct": true }
+      ],
+      "points": 1.0,
+      "explanation": "$OA = 6\\text{ cm}, OB = 8\\text{ cm} \\Rightarrow AB = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$, chu vi $40\\text{ cm}$. Diện tích $S = \\dfrac{1}{2}AC\\cdot BD = \\dfrac{12\\cdot 16}{2} = 96\\text{ cm}^2$ (không phải $192\\text{ cm}^2$)."
+    },
+    {
+      "id": "ext8-sa1",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Tính nhanh bằng hằng đẳng thức",
+      "prompt": "Tính nhanh giá trị của biểu thức $M = 105^2 - 5^2$.",
+      "acceptedAnswers": ["11000", "11 000", "11.000"],
+      "displayAnswer": "11000",
+      "points": 1.0,
+      "explanation": "$105^2 - 5^2 = (105 - 5)(105 + 5) = 100 \\cdot 110 = 11000$."
+    },
+    {
+      "id": "ext8-sa2",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Tìm giá trị nhỏ nhất",
+      "prompt": "Tìm giá trị nhỏ nhất của biểu thức $B = x^2 - 6x + 14$ với $x \\in \\mathbb{R}$.",
+      "acceptedAnswers": ["5"],
+      "displayAnswer": "5",
+      "points": 1.0,
+      "explanation": "$B = (x - 3)^2 + 5 \\ge 5$ với mọi $x$. Dấu bằng xảy ra khi $x = 3$, nên giá trị nhỏ nhất là $5$."
+    },
+    {
+      "id": "ext8-sa3",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Định lí Thales ứng dụng",
+      "prompt": "Một cái cây tạo bóng dài $4,5\\text{ m}$ trên mặt đất cùng lúc một cọc thẳng đứng cao $1,2\\text{ m}$ tạo bóng dài $0,9\\text{ m}$. Tính chiều cao của cây (đơn vị: m).",
+      "acceptedAnswers": ["6", "6.0", "6,0"],
+      "displayAnswer": "6",
+      "unitHint": "m",
+      "points": 1.0,
+      "explanation": "Theo hệ quả định lí Thales: $\\dfrac{h}{1,2} = \\dfrac{4,5}{0,9} = 5 \\Rightarrow h = 1,2 \\cdot 5 = 6\\text{ m}$."
+    },
+    {
+      "id": "ext8-sa4",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Tứ giác",
+      "prompt": "Tứ giác $ABCD$ có $\\widehat{A} = 110^\\circ, \\widehat{B} = 85^\\circ, \\widehat{C} = 75^\\circ$. Tính số đo góc $\\widehat{D}$ (đơn vị: độ).",
+      "acceptedAnswers": ["90"],
+      "displayAnswer": "90",
+      "unitHint": "độ",
+      "points": 1.0,
+      "explanation": "Tổng 4 góc trong tứ giác bằng $360^\\circ$, suy ra $\\widehat{D} = 360^\\circ - (110^\\circ + 85^\\circ + 75^\\circ) = 90^\\circ$."
+    }
+  ]
+}

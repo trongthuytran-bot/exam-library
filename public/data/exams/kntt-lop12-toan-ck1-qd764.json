@@ -1,0 +1,237 @@
+{
+  "id": "ext-g12-toan-ck1-qd764-katex",
+  "title": "Toán học 12 — Cuối học kỳ 1 (Đề JSON chuẩn QĐ 764 · Hàm số & Oxyz)",
+  "grade": 12,
+  "subject": "Toán học",
+  "term": "cuoi_hk1",
+  "examCode": "Đề JSON #1",
+  "durationMinutes": 60,
+  "scoringStyle": "thpt_qd764",
+  "textbookScope": "SGK Toán 12 Tập 1 Kết nối tri thức: Ứng dụng đạo hàm khảo sát hàm số, Vectơ và hệ tọa độ trong không gian Oxyz, Số đặc trưng đo mức độ phân tán.",
+  "policyNote": "Đề tự luyện mô phỏng nạp từ ./data/manifest.json theo cấu trúc QĐ 764 (Phần II bậc thang 0,1/0,25/0,5/1,0; Phần III Toán 0,5 đ/câu) và TT 89/2026 (Lớp 12 đề chung Sở hệ số 3).",
+  "description": "Đề luyện 16 câu chuẩn QĐ 764 (6 câu Phần I = 3,0 đ · 4 câu Phần II = 4,0 đ · 6 câu Phần III = 3,0 đ) kèm công thức KaTeX đầy đủ.",
+  "questions": [
+    {
+      "id": "ext12-m1",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Tính đơn điệu của hàm số",
+      "prompt": "Cho hàm số $y = x^3 - 3x^2 + 2$. Hàm số nghịch biến trên khoảng nào sau đây?",
+      "options": [
+        "$(0; 2)$",
+        "$(-\\infty; 0)$",
+        "$(2; +\\infty)$",
+        "$(-2; 0)$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Ta có $y' = 3x^2 - 6x = 3x(x - 2)$. Do $y' < 0 \\Leftrightarrow 0 < x < 2$ nên hàm số nghịch biến trên $(0; 2)$."
+    },
+    {
+      "id": "ext12-m2",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Đường tiệm cận",
+      "prompt": "Đồ thị hàm số $$y = \\frac{2x - 1}{x + 3}$$ có đường tiệm cận ngang và tiệm cận đứng lần lượt là:",
+      "options": [
+        "$y = 2$ và $x = -3$",
+        "$y = -3$ và $x = 2$",
+        "$y = 2$ và $x = 3$",
+        "$y = -\\dfrac{1}{3}$ và $x = -3$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "$\\lim_{x\\to \\pm\\infty} \\dfrac{2x-1}{x+3} = 2$ (TCN $y=2$) và nghiệm mẫu $x = -3$ không là nghiệm tử (TCĐ $x=-3$)."
+    },
+    {
+      "id": "ext12-m3",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Giá trị lớn nhất - nhỏ nhất",
+      "prompt": "Giá trị nhỏ nhất của hàm số $f(x) = x + \\dfrac{4}{x}$ trên đoạn $[1; 4]$ bằng:",
+      "options": [
+        "$4$",
+        "$5$",
+        "$2$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "$f'(x) = 1 - \\dfrac{4}{x^2} = 0 \\Rightarrow x = 2 \\in [1; 4]$. Ta có $f(1) = 5, f(2) = 4, f(4) = 5$, nên $\\min_{[1;4]} f(x) = 4$."
+    },
+    {
+      "id": "ext12-m4",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Tọa độ vectơ Oxyz",
+      "prompt": "Trong không gian $Oxyz$, cho $\\vec{u} = (2; -1; 3)$ và $\\vec{v} = (1; 4; -2)$. Tích vô hướng $\\vec{u} \\cdot \\vec{v}$ bằng:",
+      "options": [
+        "$-8$",
+        "$8$",
+        "$-4$",
+        "$12$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "$\\vec{u}\\cdot\\vec{v} = 2\\cdot 1 + (-1)\\cdot 4 + 3\\cdot(-2) = 2 - 4 - 6 = -8$."
+    },
+    {
+      "id": "ext12-m5",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Trung điểm trong Oxyz",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1; -3; 5)$ và $B(3; 1; -1)$. Tọa độ trung điểm $M$ của đoạn thẳng $AB$ là:",
+      "options": [
+        "$(2; -1; 2)$",
+        "$(4; -2; 4)$",
+        "$(1; 2; -3)$",
+        "$(2; 1; 2)$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "$M\\left(\\dfrac{1+3}{2}; \\dfrac{-3+1}{2}; \\dfrac{5-1}{2}\\right) = (2; -1; 2)$."
+    },
+    {
+      "id": "ext12-m6",
+      "part": 1,
+      "type": "mcq",
+      "topic": "Khoảng biến thiên mẫu số liệu ghép nhóm",
+      "prompt": "Một mẫu số liệu ghép nhóm có nhóm đầu tiên là $[10; 20)$ và nhóm cuối cùng là $[60; 70)$ (cả hai nhóm đều có tần số khác 0). Khoảng biến thiên $R$ của mẫu số liệu là:",
+      "options": [
+        "$60$",
+        "$50$",
+        "$70$",
+        "$10$"
+      ],
+      "correctIndex": 0,
+      "points": 0.5,
+      "explanation": "Khoảng biến thiên $R = u_{k+1} - u_1 = 70 - 10 = 60$."
+    },
+    {
+      "id": "ext12-tf1",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Khảo sát hàm phân thức bậc 2/bậc 1",
+      "prompt": "Cho hàm số $$y = f(x) = \\frac{x^2 + x + 1}{x + 1} = x + \\frac{1}{x + 1}$$. Xét các khẳng định sau:",
+      "statements": [
+        { "label": "a", "text": "Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{-1\\}$.", "correct": true },
+        { "label": "b", "text": "Đạo hàm $f'(x) = 1 - \\dfrac{1}{(x + 1)^2}$.", "correct": true },
+        { "label": "c", "text": "Đồ thị hàm số có đường tiệm cận xiên là $y = x + 1$.", "correct": false },
+        { "label": "d", "text": "Hàm số đạt cực tiểu tại $x = 0$ với giá trị cực tiểu $y_{\\text{CT}} = 1$.", "correct": true }
+      ],
+      "points": 1.0,
+      "explanation": "Vì $f(x) = x + \\dfrac{1}{x+1}$ nên tiệm cận xiên là $y = x$ (c sai). $f'(x) = 0 \\Leftrightarrow x = 0$ (cực tiểu, $f(0) = 1$) hoặc $x = -2$ (cực đại)."
+    },
+    {
+      "id": "ext12-tf2",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Khảo sát hàm bậc ba",
+      "prompt": "Cho hàm số $y = g(x) = x^3 - 3x + 4$. Xét tính Đúng/Sai của từng mệnh đề:",
+      "statements": [
+        { "label": "a", "text": "Hàm số có hai điểm cực trị là $x = -1$ và $x = 1$.", "correct": true },
+        { "label": "b", "text": "Giá trị cực đại của hàm số là $g(-1) = 6$.", "correct": true },
+        { "label": "c", "text": "Tâm đối xứng của đồ thị hàm số là điểm $I(0; 4)$.", "correct": true },
+        { "label": "d", "text": "Đồ thị hàm số cắt trục hoành tại đúng $3$ điểm phân biệt.", "correct": false }
+      ],
+      "points": 1.0,
+      "explanation": "$g(-1) = 6 > 0$ và $g(1) = 2 > 0$ nên $g_{\\text{CĐ}}\\cdot g_{\\text{CT}} > 0$, đồ thị chỉ cắt trục hoành tại 1 điểm (d sai)."
+    },
+    {
+      "id": "ext12-tf3",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Hình học Oxyz",
+      "prompt": "Trong không gian $Oxyz$, cho ba điểm $A(1; 0; 2), B(3; 2; 0), C(1; 4; 2)$.",
+      "statements": [
+        { "label": "a", "text": "Vectơ $\\overrightarrow{AB} = (2; 2; -2)$.", "correct": true },
+        { "label": "b", "text": "Độ dài đoạn thẳng $AC = 4$.", "correct": true },
+        { "label": "c", "text": "Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ vuông góc với nhau.", "correct": false },
+        { "label": "d", "text": "Trọng tâm $G$ của $\\triangle ABC$ có cao độ $z_G = \\dfrac{4}{3}$.", "correct": true }
+      ],
+      "points": 1.0,
+      "explanation": "$\\overrightarrow{AB}=(2;2;-2)$, $\\overrightarrow{AC}=(0;4;0) \\Rightarrow AC=4$ và $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 8 \\ne 0$ (không vuông góc). $z_G = (2+0+2)/3 = 4/3$."
+    },
+    {
+      "id": "ext12-tf4",
+      "part": 2,
+      "type": "true_false",
+      "topic": "Bài toán tối ưu thực tế",
+      "prompt": "Một hộp không nắp làm từ tấm bìa hình vuông cạnh $12\\text{ cm}$ bằng cách cắt bỏ 4 hình vuông cạnh $x\\text{ cm}$ ($0 < x < 6$) ở 4 góc rồi gập lên.",
+      "statements": [
+        { "label": "a", "text": "Thể tích hộp là $V(x) = x(12 - 2x)^2 = 4x^3 - 48x^2 + 144x$.", "correct": true },
+        { "label": "b", "text": "Đạo hàm $V'(x) = 12x^2 - 96x + 144 = 12(x - 2)(x - 6)$.", "correct": true },
+        { "label": "c", "text": "Thể tích đạt lớn nhất khi $x = 3\\text{ cm}$.", "correct": false },
+        { "label": "d", "text": "Thể tích lớn nhất của hộp bằng $128\\text{ cm}^3$.", "correct": true }
+      ],
+      "points": 1.0,
+      "explanation": "Với $0 < x < 6$, $V'(x) = 0 \\Leftrightarrow x = 2$. Khi đó $V_{\\max} = V(2) = 2\\cdot(12 - 4)^2 = 128\\text{ cm}^3$."
+    },
+    {
+      "id": "ext12-sa1",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Cực trị hàm số",
+      "prompt": "Tính tổng giá trị cực đại và giá trị cực tiểu của hàm số $y = x^3 - 3x^2 + 5$.",
+      "acceptedAnswers": ["6"],
+      "displayAnswer": "6",
+      "points": 0.5,
+      "explanation": "$y' = 3x^2 - 6x = 0 \\Leftrightarrow x = 0 \\text{ (CĐ: } y=5)$ hoặc $x = 2 \\text{ (CT: } y=1)$. Tổng bằng $5 + 1 = 6$."
+    },
+    {
+      "id": "ext12-sa2",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "GTLN trên đoạn",
+      "prompt": "Tìm giá trị lớn nhất của hàm số $y = -x^3 + 3x + 2$ trên đoạn $[0; 2]$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "4",
+      "points": 0.5,
+      "explanation": "$y' = -3x^2 + 3 = 0 \\Rightarrow x = 1 \\in [0; 2]$. Tính $y(0) = 2, y(1) = 4, y(2) = 0$, nên GTLN bằng $4$."
+    },
+    {
+      "id": "ext12-sa3",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Độ dài vectơ Oxyz",
+      "prompt": "Tính độ dài của vectơ $\\vec{a} = (3; -4; 12)$ trong không gian $Oxyz$.",
+      "acceptedAnswers": ["13"],
+      "displayAnswer": "13",
+      "points": 0.5,
+      "explanation": "$|\\vec{a}| = \\sqrt{3^2 + (-4)^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13$."
+    },
+    {
+      "id": "ext12-sa4",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Tọa độ hình bình hành Oxyz",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1; 2; 0), B(4; 1; 2), C(2; 5; 3)$. Biết $ABCD$ là hình bình hành, tính tổng tọa độ $x_D + y_D + z_D$ của điểm $D$.",
+      "acceptedAnswers": ["6"],
+      "displayAnswer": "6",
+      "points": 0.5,
+      "explanation": "$\\overrightarrow{AB} = \\overrightarrow{DC} \\Rightarrow D = A + C - B = (1+2-4; 2+5-1; 0+3-2) = (-1; 6; 1)$, suy ra $x_D + y_D + z_D = 6$."
+    },
+    {
+      "id": "ext12-sa5",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Tiệm cận đồ thị",
+      "prompt": "Hỏi đồ thị hàm số $$y = \\frac{x + 2}{x^2 - 4}$$ có tất cả bao nhiêu đường tiệm cận (đứng và ngang)?",
+      "acceptedAnswers": ["2"],
+      "displayAnswer": "2",
+      "points": 0.5,
+      "explanation": "Với $x \\ne -2$, $y = \\dfrac{1}{x - 2}$ nên có 1 TCĐ $x = 2$ và 1 TCN $y = 0$. Tổng cộng có 2 đường tiệm cận."
+    },
+    {
+      "id": "ext12-sa6",
+      "part": 3,
+      "type": "short_answer",
+      "topic": "Phương sai mẫu số liệu",
+      "prompt": "Một mẫu số liệu có độ lệch chuẩn bằng $2,5$. Tính phương sai $s^2$ của mẫu số liệu đó.",
+      "acceptedAnswers": ["6.25", "6,25"],
+      "displayAnswer": "6,25",
+      "points": 0.5,
+      "explanation": "Phương sai bằng bình phương độ lệch chuẩn: $s^2 = 2,5^2 = 6,25$."
+    }
+  ]
+}
