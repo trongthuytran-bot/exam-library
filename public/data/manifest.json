@@ -1,0 +1,21 @@
+{
+  "version": "2026.12.23",
+  "curriculum": "GDPT 2018 — Kết nối tri thức với cuộc sống (QĐ 3588/QĐ-BGDĐT)",
+  "description": "Danh mục đề thi JSON mở rộng kiến trúc 3 lớp (tải qua ./data/manifest.json, hỗ trợ cập nhật ngoại tuyến qua Service Worker).",
+  "exams": [
+    {
+      "id": "ext-g8-toan-ck1-katex",
+      "file": "./data/exams/kntt-lop8-toan-ck1-chuyen-de.json",
+      "grade": 8,
+      "subject": "Toán học",
+      "term": "cuoi_hk1"
+    },
+    {
+      "id": "ext-g12-toan-ck1-qd764-katex",
+      "file": "./data/exams/kntt-lop12-toan-ck1-qd764.json",
+      "grade": 12,
+      "subject": "Toán học",
+      "term": "cuoi_hk1"
+    }
+  ]
+}
