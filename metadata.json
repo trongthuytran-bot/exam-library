@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Thi 2026 — Trợ lý Học tập & Luyện đề THCS",
+  "description": "Trợ lý tư vấn học tập năm học 2026–2027 cho phụ huynh Việt Nam (ưu tiên TP.HCM) và phòng luyện đề kiểm tra học kỳ trực tuyến cho học sinh THCS theo SGK Kết nối tri thức với cuộc sống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
